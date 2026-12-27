@@ -620,7 +620,7 @@ const $=i=>document.getElementById(i),cv=$('view'),ctx=cv.getContext('2d'),calm=
 const KEY='pahad-kudne-ka-race-1',rs=n=>'₹'+Math.round(n).toLocaleString('en-IN');
 /* TESTING: true opens every stage and vehicle and makes upgrades free. Set it to false to bring back all locks and prices.
    Test upgrades are kept apart (save.tup), so the real unlocks and upgrades are not changed. */
-const TESTING=true;
+const TESTING=false;
 const save={tup:{},coins:0,stages:['gaon'],vehs:['auto'],up:{},best:{},stage:0,veh:0,snd:true,mus:true,v:0,sid:'',vid:'',diff:1,race:false,wins:0,mis:{},opt:{btn:matchMedia('(pointer:coarse)').matches,size:1,swap:false,vib:true}};
 try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');for(const k in save)if(typeof o[k]==typeof save[k]&&o[k])save[k]=k=='opt'?{...save.opt,...o.opt}:o[k];for(const k of['snd','mus'])if(o[k]===false)save[k]=false;if(o.diff===0)save.diff=0;
  /* the first version had fewer stages and vehicles, and one easier level */

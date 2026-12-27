@@ -34,6 +34,6 @@ To play offline, download `index.html` and open it in a browser such as Chrome o
 
 ## Status
 
-Still being built. For testing, every stage and vehicle is unlocked and upgrades are free. To turn the locks and prices back on, set `TESTING` to `false` in `index.html`.
+Still being built. You start with Village Road and the Auto Rickshaw, and unlock the other stages, vehicles and upgrades with the coins you collect.
 
 Progress is saved in your own browser.
