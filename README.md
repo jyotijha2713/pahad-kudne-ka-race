@@ -1,12 +1,16 @@
 # Pahad Kudne Ka Race
 
+**[▶ Play it in your browser](https://jyotijha2713.github.io/pahad-kudne-ka-race/)**
+
 A hill driving game with Indian vehicles and Indian places. Climb the hills, collect coins, catch the petrol cans and don't land on your head.
 
 The whole game is one file, `index.html`. It needs no installation and works offline.
 
 ## How to play
 
-Download `index.html` and open it in a browser such as Chrome or Edge. It works on computers and has touch pedals for phones.
+Open the [play link](https://jyotijha2713.github.io/pahad-kudne-ka-race/) on a computer or phone. On a phone, turn it sideways for a wider view of the road.
+
+To play offline, download `index.html` and open it in a browser such as Chrome or Edge.
 
 ## Controls
 
